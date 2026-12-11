@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LM2596 CONNECTOR") (type "KiCad") (uri "${KIPRJMOD}/lib/LM2596 CONNECTOR.pretty") (options "") (descr "Footprint for the LM2596 buck module (4 header-pin legs)"))
+)
